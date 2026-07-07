@@ -168,17 +168,6 @@ The project follows a modern MERN architecture with secure authentication, REST 
 
 ---
 
-## 🛠 Admin Dashboard
-
-![Admin](screenshots/admin.png)
-
----
-
-## ➕ Add Restaurant
-
-![Add Restaurant](screenshots/add-restaurant.png)
-
----
 
 # 📂 Folder Structure
 

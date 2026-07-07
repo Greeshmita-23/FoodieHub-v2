@@ -1,0 +1,53 @@
+.details-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  display: flex;
+  gap: 40px;
+  padding: 20px;
+}
+
+.details-image {
+  width: 420px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.details-content {
+  flex: 1;
+}
+
+.rating {
+  color: green;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.dish-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f7f7;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.dish-card button {
+  background: #ff6b35;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.back-btn {
+  margin-top: 30px;
+  background: black;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}

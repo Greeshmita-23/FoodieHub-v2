@@ -1,0 +1,52 @@
+.footer {
+  background: #222;
+  color: white;
+  padding: 50px 20px;
+  margin-top: 80px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.footer h2 {
+  font-size: 34px;
+  margin-bottom: 18px;
+  color: #ff6b35;
+}
+
+.footer p {
+  margin: 10px 0;
+  color: #ddd;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.footer hr {
+  margin: 25px auto;
+  width: 80%;
+  border: none;
+  border-top: 1px solid #444;
+}
+
+.footer-copy {
+  margin-top: 20px;
+  font-size: 15px;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 40px 20px;
+  }
+
+  .footer h2 {
+    font-size: 28px;
+  }
+
+  .footer p {
+    font-size: 16px;
+  }
+}

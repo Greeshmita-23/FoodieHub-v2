@@ -1,0 +1,33 @@
+.search-container {
+  margin-top: 35px;
+  display: flex;
+  justify-content: center;
+}
+
+.search-box {
+  width: 650px;
+  background: white;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  padding: 15px 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.search-icon {
+  color: #ff6b35;
+  font-size: 20px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  margin-left: 15px;
+  width: 100%;
+  font-size: 18px;
+  background: transparent;
+}
+
+.search-box:focus-within {
+  box-shadow: 0 5px 25px rgba(255, 107, 53, 0.3);
+}

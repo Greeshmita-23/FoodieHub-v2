@@ -283,13 +283,15 @@ JWT_SECRET=YOUR_SECRET_KEY
 
 ---
 
+---
+
 ## 🏗️ Interactive Project Architecture
 
-Explore the interactive architecture diagram of SentinelRx, generated using GitDiagram.
+Explore the interactive architecture diagram of FoodieHub-v2, generated using GitDiagram.
 
-🔗 [View Interactive Architecture](https://gitdiagram.com/greeshmita-23/sentinelrx)
+🔗 [View Interactive Architecture](https://gitdiagram.com/greeshmita-23/foodiehub-v2)
 
-The diagram provides a visual overview of the project's structure, major components, application flow, and component relationships.
+The diagram provides a visual overview of the application's structure, frontend and backend components, application flow, and component relationships.
 
 
 # 🌟 Future Enhancements
